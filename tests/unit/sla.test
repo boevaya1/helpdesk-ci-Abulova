@@ -1,0 +1,4 @@
+test('critical priority has 15 minutes', () => {
+  expect(responseMinutes('critical')).toBe(15);
+});
+
